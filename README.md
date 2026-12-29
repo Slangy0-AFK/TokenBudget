@@ -1,8 +1,8 @@
-# System Stability Toolkit
+# TokenBudget
 
-System Stability Toolkit fixes AI workload overload: it plans queue size, concurrency, and batch size against CPU and memory limits so large jobs run steadily instead of crashing the machine.
+TokenBudget fixes AI workload overload: it plans queue size, concurrency, and batch size against CPU and memory limits so large jobs run steadily instead of crashing the machine.
 
-The System Stability Toolkit provides workload planning for applications that need to manage queue size, concurrency, and task batches against available CPU and memory capacity.
+The TokenBudget provides workload planning for applications that need to manage queue size, concurrency, and task batches against available CPU and memory capacity.
 
 ## Download
 
@@ -105,7 +105,7 @@ To receive the recommendations in JSON format for another program, run:
 python3 crash_fix.py 2048 --json
 ```
 
-## Integration with the AI Reliability & Operations Framework
+## Integration with ProofGate Core
 
 **System role:** Workload and resource planning.
 
@@ -113,6 +113,6 @@ Provides queue, concurrency, and batch-size recommendations using workload size 
 
 **Connection contract:** A Python adapter supplies the workload and resource inputs and returns the recommended limits as structured planning data.
 
-The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
+The central integration guide and module inventory are maintained in the [ProofGate Core](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
 
 **Runtime handoff:** The host registers a Python adapter around the workload advisor. The adapter returns queue, concurrency, and batch recommendations as structured planning data.
