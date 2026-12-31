@@ -9,7 +9,7 @@ The TokenBudget provides workload planning for applications that need to manage 
 Users can download and use this project from GitHub:
 
 - Select **Code**, then **Download ZIP** to download it without Git; or
-- use `git clone https://github.com/Slangy0-AFK/computer-crash-fix-.git` to download it with Git.
+- use `git clone https://github.com/Slangy0-AFK/TokenBudget.git` to download it with Git.
 
 After downloading, open a terminal in the extracted project folder and follow the application or testing steps below. Python 3 is required.
 
